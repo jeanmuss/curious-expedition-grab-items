@@ -1,0 +1,10 @@
+{
+  "modInfo": {
+    "id": "tce-local-achievement-helper",
+    "name": "Achievement Helper / 成就辅助 (F8)",
+    "version": "0.5",
+    "authors": ["Local Achievement Helper contributors"],
+    "description": "Enable this mod, then press F8 during an expedition. Item, gold and event assistance. Requires the GitHub loader installer. 勾选启用后，探索中按 F8 打开。需要安装 GitHub 加载补丁。"
+  },
+  "modEntries": []
+}
